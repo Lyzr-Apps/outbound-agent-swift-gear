@@ -1,0 +1,135 @@
+{
+  "workflow_name": "Outbound Sales Automation Platform",
+  "workflow_description": "Complete outbound sales automation with prospect research, email personalization, delivery, and response handling",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Campaign Input",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 250 }
+    },
+    {
+      "id": "campaign_orchestrator",
+      "type": "Agent",
+      "label": "Campaign Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "696fbfe9d6d0dcaec1115278",
+      "agent_type": "manager",
+      "position": { "x": 350, "y": 250 }
+    },
+    {
+      "id": "prospect_research",
+      "type": "Agent",
+      "label": "Prospect Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696fbfa9d6d0dcaec111525d",
+      "agent_type": "sub-agent",
+      "position": { "x": 600, "y": 150 }
+    },
+    {
+      "id": "email_personalization",
+      "type": "Agent",
+      "label": "Email Personalization Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696fbfc4d6d0dcaec1115263",
+      "agent_type": "sub-agent",
+      "position": { "x": 600, "y": 350 }
+    },
+    {
+      "id": "email_sender",
+      "type": "Agent",
+      "label": "Email Sender Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696fc0091d92f5e2dd227913",
+      "agent_type": "independent",
+      "position": { "x": 850, "y": 250 }
+    },
+    {
+      "id": "response_handler",
+      "type": "Agent",
+      "label": "Response Handler Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696fc0281d92f5e2dd227920",
+      "agent_type": "independent",
+      "position": { "x": 1100, "y": 250 }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Campaign Results",
+      "nodeCategory": "end",
+      "position": { "x": 1350, "y": 250 }
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "campaign_orchestrator" },
+    { "source": "campaign_orchestrator", "target": "prospect_research" },
+    { "source": "campaign_orchestrator", "target": "email_personalization" },
+    { "source": "campaign_orchestrator", "target": "email_sender" },
+    { "source": "email_sender", "target": "response_handler" },
+    { "source": "response_handler", "target": "output_node" }
+  ],
+  "agents": [
+    {
+      "agent_id": "696fbfe9d6d0dcaec1115278",
+      "name": "Campaign Orchestrator",
+      "type": "manager",
+      "description": "Coordinates prospect research and email personalization workflow, aggregates enriched prospect data with personalized email drafts for review",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": ["696fbfa9d6d0dcaec111525d", "696fbfc4d6d0dcaec1115263"],
+      "trigger": "Generate Campaign (Dashboard Button)"
+    },
+    {
+      "agent_id": "696fbfa9d6d0dcaec111525d",
+      "name": "Prospect Research Agent",
+      "type": "sub-agent",
+      "description": "Conducts deep research on prospects using web search - finds LinkedIn activity, Twitter presence, company news, recent achievements, pain points, and tech stack",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "trigger": "Auto (via Campaign Orchestrator)"
+    },
+    {
+      "agent_id": "696fbfc4d6d0dcaec1115263",
+      "name": "Email Personalization Agent",
+      "type": "sub-agent",
+      "description": "Generates hyper-personalized cold email copy using research insights - crafts compelling subject lines, opening hooks referencing prospect's recent activity, and clear CTAs",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "trigger": "Auto (via Campaign Orchestrator)"
+    },
+    {
+      "agent_id": "696fc0091d92f5e2dd227913",
+      "name": "Email Sender Agent",
+      "type": "independent",
+      "description": "Sends approved personalized emails to prospects at scale via Gmail, handles batching and delivery confirmation",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["Gmail (GMAIL_SEND_EMAIL)"],
+      "trigger": "Send Campaign (Review Screen Button)"
+    },
+    {
+      "agent_id": "696fc0281d92f5e2dd227920",
+      "name": "Response Handler Agent",
+      "type": "independent",
+      "description": "Analyzes incoming email responses, classifies intent (interested/not interested/question/objection), drafts appropriate follow-up replies with Calendly booking links for interested prospects",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "tools": ["Gmail (GMAIL_FETCH_EMAILS)", "Calendly (CALENDLY_LIST_USER_AVAILABILITY_SCHEDULES, CALENDLY_CREATE_ONE_OFF_EVENT_TYPE)"],
+      "trigger": "Process Responses (Inbox Screen Button)"
+    }
+  ],
+  "created_at": "2026-01-20T00:00:00Z",
+  "status": "complete"
+}

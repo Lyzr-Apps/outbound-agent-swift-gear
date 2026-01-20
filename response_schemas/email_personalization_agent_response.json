@@ -1,0 +1,105 @@
+{
+  "agent_name": "Email Personalization Agent",
+  "agent_id": "696fbfc4d6d0dcaec1115263",
+  "agent_purpose": "email_writer",
+  "description": "Email personalization agent that creates highly personalized outbound sales emails with multiple subject lines, opening hooks, value propositions, and A/B test variants based on prospect research.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "subject_lines": [
+        "string"
+      ],
+      "email_body": "string",
+      "opening_hook": "string",
+      "value_proposition": "string",
+      "cta": "string",
+      "personalization_elements": [
+        "string"
+      ],
+      "email_variants": [
+        {
+          "variant_name": "string",
+          "subject": "string",
+          "body": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "subject_lines": [
+        "Loved your post on AI in retail\u2014quick idea",
+        "Congrats on your new store launch\u2014streamline ops?",
+        "Saw your sustainability update\u2014can help accelerate impact"
+      ],
+      "email_body": "Hi [Name],\n\nI enjoyed your recent LinkedIn post on AI enhancing customer experience at [Company]. We've helped brands like RetailPro cut checkout times by 30%\u2014could we explore if this fits your workflow? Open to a quick 10-min chat this week?\n\nBest,\n[Your Name]",
+      "opening_hook": "I enjoyed your recent LinkedIn post on AI enhancing customer experience at [Company].",
+      "value_proposition": "We've helped brands like RetailPro cut checkout times by 30%, streamlining in-store experiences while addressing the operational bottlenecks you mentioned.",
+      "cta": "Open to a quick 10-min chat this week?",
+      "personalization_elements": [
+        "Recent LinkedIn post on AI in customer experience",
+        "Reference to specific operational pain points",
+        "Industry-relevant social proof (RetailPro)"
+      ],
+      "email_variants": [
+        {
+          "variant_name": "Efficiency Focus",
+          "subject": "Loved your post on AI in retail\u2014quick idea",
+          "body": "Hi [Name],\n\nYour latest post on AI and in-store tech was insightful. We've recently supported RetailPro to speed up their checkout by 30%. Would love to share a quick idea\u2014do you have 10 minutes this week?\n\nBest,\n[Your Name]"
+        },
+        {
+          "variant_name": "Sustainability Angle",
+          "subject": "Saw your sustainability update\u2014can help accelerate impact",
+          "body": "Hi [Name],\n\nCongrats on your commitment to sustainability at [Company]. We've helped similar businesses cut energy costs and boost efficiency. Would a short call to discuss strategies be of interest?\n\nBest,\n[Your Name]"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Email Personalization Agent",
+      "timestamp": "2024-06-13T14:25:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T17:53:04.928176",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "subject_lines": [
+        "Loved your post on AI in retail\u2014quick idea",
+        "Congrats on your new store launch\u2014streamline ops?",
+        "Saw your sustainability update\u2014can help accelerate impact"
+      ],
+      "email_body": "Hi [Name],\n\nI enjoyed your recent LinkedIn post on AI enhancing customer experience at [Company]. We've helped brands like RetailPro cut checkout times by 30%\u2014could we explore if this fits your workflow? Open to a quick 10-min chat this week?\n\nBest,\n[Your Name]",
+      "opening_hook": "I enjoyed your recent LinkedIn post on AI enhancing customer experience at [Company].",
+      "value_proposition": "We've helped brands like RetailPro cut checkout times by 30%, streamlining in-store experiences while addressing the operational bottlenecks you mentioned.",
+      "cta": "Open to a quick 10-min chat this week?",
+      "personalization_elements": [
+        "Recent LinkedIn post on AI in customer experience",
+        "Reference to specific operational pain points",
+        "Industry-relevant social proof (RetailPro)"
+      ],
+      "email_variants": [
+        {
+          "variant_name": "Efficiency Focus",
+          "subject": "Loved your post on AI in retail\u2014quick idea",
+          "body": "Hi [Name],\n\nYour latest post on AI and in-store tech was insightful. We've recently supported RetailPro to speed up their checkout by 30%. Would love to share a quick idea\u2014do you have 10 minutes this week?\n\nBest,\n[Your Name]"
+        },
+        {
+          "variant_name": "Sustainability Angle",
+          "subject": "Saw your sustainability update\u2014can help accelerate impact",
+          "body": "Hi [Name],\n\nCongrats on your commitment to sustainability at [Company]. We've helped similar businesses cut energy costs and boost efficiency. Would a short call to discuss strategies be of interest?\n\nBest,\n[Your Name]"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Email Personalization Agent",
+      "timestamp": "2024-06-13T14:25:00Z"
+    }
+  }
+}

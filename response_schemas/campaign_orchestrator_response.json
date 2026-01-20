@@ -1,0 +1,64 @@
+{
+  "agent_name": "Campaign Orchestrator",
+  "agent_id": "696fbfe9d6d0dcaec1115278",
+  "agent_purpose": "manager",
+  "description": "Manager agent that coordinates Prospect Research and Email Personalization sub-agents to process sales campaigns",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "campaign_id": "string",
+      "prospects_processed": "number",
+      "enriched_prospects": [
+        "any"
+      ],
+      "status": "string",
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sub_agents_used": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "campaign_id": "campaign_20240613T002354Z",
+      "prospects_processed": 0,
+      "enriched_prospects": [],
+      "status": "completed",
+      "summary": "Processed 0 prospects with research and personalized emails"
+    },
+    "metadata": {
+      "agent_name": "Campaign Orchestrator",
+      "timestamp": "2024-06-13T00:23:54Z",
+      "sub_agents_used": [
+        "Prospect Research Agent",
+        "Email Personalization Agent"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T17:55:42.756748",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "campaign_id": "campaign_20240613T002354Z",
+      "prospects_processed": 0,
+      "enriched_prospects": [],
+      "status": "completed",
+      "summary": "Processed 0 prospects with research and personalized emails"
+    },
+    "metadata": {
+      "agent_name": "Campaign Orchestrator",
+      "timestamp": "2024-06-13T00:23:54Z",
+      "sub_agents_used": [
+        "Prospect Research Agent",
+        "Email Personalization Agent"
+      ]
+    }
+  }
+}

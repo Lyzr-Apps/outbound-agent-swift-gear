@@ -1,0 +1,44 @@
+{
+  "agent_name": "Response Handler Agent",
+  "agent_id": "696fc0281d92f5e2dd227920",
+  "test_message": "{\"from\": \"sarah.chen@techventures.com\", \"subject\": \"Re: Scaling your sales team\", \"body\": \"This looks interesting! Would love to learn more. Do you have time for a quick call?\", \"original_email\": \"Hi Sarah, Saw your recent post...\"}",
+  "expected_purpose": "response_classifier",
+  "timestamp": "2026-01-20T17:51:58.047896",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "total_responses": 1,
+      "responses_analyzed": 1,
+      "response_breakdown": {
+        "interested": 1,
+        "not_interested": 0,
+        "questions": 0,
+        "objections": 0
+      },
+      "analyzed_responses": [
+        {
+          "prospect_name": "Sarah Chen",
+          "prospect_email": "sarah.chen@techventures.com",
+          "original_message": "This looks interesting! Would love to learn more. Do you have time for a quick call?",
+          "intent_classification": "interested",
+          "sentiment": "positive",
+          "key_points": [
+            "Expressed interest in learning more",
+            "Requested a quick call"
+          ],
+          "draft_reply": "Hi Sarah,\n\nThanks for your positive response! I'd be delighted to share more and answer any questions you have. Please use the link below to book a time that suits you for a quick call:\n\n[Calendly link]\n\nLooking forward to our conversation!\n\nBest regards,\n[Your Name]",
+          "calendly_link": "[Calendly link]",
+          "recommended_action": "Send reply with Calendly booking link to schedule a call with Sarah."
+        }
+      ],
+      "summary": "One response analyzed from Sarah Chen, who is interested and has requested a call. Next step is to send a positive reply with a Calendly scheduling link."
+    },
+    "metadata": {
+      "agent_name": "Response Handler Agent",
+      "timestamp": "2024-06-13T18:31:21Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"total_responses\": 1,\n    \"responses_analyzed\": 1,\n    \"response_breakdown\": {\n      \"interested\": 1,\n      \"not_interested\": 0,\n      \"questions\": 0,\n      \"objections\": 0\n    },\n    \"analyzed_responses\": [\n      {\n        \"prospect_name\": \"Sarah Chen\",\n        \"prospect_email\": \"sarah.chen@techventures.com\",\n        \"original_message\": \"This looks interesting! Would love to learn more. Do you have time for a quick call?\",\n        \"intent_classification\": \"interested\",\n        \"sentiment\": \"positive\",\n        \"key_points\": [\n          \"Expressed interest in learning more\",\n          \"Requested a quick call\"\n        ],\n        \"draft_reply\": \"Hi Sarah,\\n\\nThanks for your positive response! I'd be delighted to share more and answer any questions you have. Please use the link below to book a time that suits you for a quick call:\\n\\n[Calendly link]\\n\\nLooking forward to our conversation!\\n\\nBest regards,\\n[Your Name]\",\n        \"calendly_link\": \"[Calendly link]\",\n        \"recommended_action\": \"Send reply with Calendly booking link to schedule a call with Sarah.\"\n      }\n    ],\n    \"summary\": \"One response analyzed from Sarah Chen, who is interested and has requested a call. Next step is to send a positive reply with a Calendly scheduling link.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Response Handler Agent\",\n    \"timestamp\": \"2024-06-13T18:31:21Z\"\n  }\n}"
+}

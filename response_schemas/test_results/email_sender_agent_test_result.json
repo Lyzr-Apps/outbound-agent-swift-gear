@@ -1,0 +1,35 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "696fc0091d92f5e2dd227913",
+  "test_message": "{\"recipient\": \"sarah.chen@techventures.com\", \"subject\": \"Scaling your sales team at TechVentures\", \"body\": \"Hi Sarah,\\n\\nSaw your recent post about scaling sales teams...\", \"campaign_id\": \"camp_001\"}",
+  "expected_purpose": "email_sender",
+  "timestamp": "2026-01-20T17:51:50.796121",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "campaign_id": "camp_001",
+      "total_emails": 1,
+      "emails_sent": 0,
+      "emails_failed": 1,
+      "delivery_report": [
+        {
+          "prospect_name": "Sarah Chen",
+          "prospect_email": "sarah.chen@techventures.com",
+          "sent_status": "failed",
+          "message_id": "",
+          "sent_timestamp": "2024-06-11T18:08:22Z",
+          "error_message": "Failed to get sender information: Failed to fetch user profile: 403"
+        }
+      ],
+      "batch_summary": "All emails in the current batch failed to send due to a sender authentication error (403: Failed to fetch user profile). No emails were sent.",
+      "next_batch_recommended": false
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2024-06-11T18:08:22Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"campaign_id\": \"camp_001\",\n    \"total_emails\": 1,\n    \"emails_sent\": 0,\n    \"emails_failed\": 1,\n    \"delivery_report\": [\n      {\n        \"prospect_name\": \"Sarah Chen\",\n        \"prospect_email\": \"sarah.chen@techventures.com\",\n        \"sent_status\": \"failed\",\n        \"message_id\": \"\",\n        \"sent_timestamp\": \"2024-06-11T18:08:22Z\",\n        \"error_message\": \"Failed to get sender information: Failed to fetch user profile: 403\"\n      }\n    ],\n    \"batch_summary\": \"All emails in the current batch failed to send due to a sender authentication error (403: Failed to fetch user profile). No emails were sent.\",\n    \"next_batch_recommended\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Sender Agent\",\n    \"timestamp\": \"2024-06-11T18:08:22Z\"\n  }\n}"
+}

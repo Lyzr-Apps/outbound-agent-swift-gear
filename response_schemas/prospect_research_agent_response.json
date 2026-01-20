@@ -1,0 +1,136 @@
+{
+  "agent_name": "Prospect Research Agent",
+  "agent_id": "696fbfa9d6d0dcaec111525d",
+  "agent_purpose": "research",
+  "description": "Research agent that gathers comprehensive prospect intelligence including LinkedIn activity, company news, pain points, tech stack, and personalization hooks for outbound sales.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "prospect_name": "string",
+      "company": "string",
+      "linkedin_activity": [
+        "string"
+      ],
+      "twitter_presence": [
+        "string"
+      ],
+      "company_news": [
+        "string"
+      ],
+      "recent_achievements": [
+        "string"
+      ],
+      "pain_points": [
+        "string"
+      ],
+      "tech_stack": [
+        "string"
+      ],
+      "research_summary": "string",
+      "personalization_hooks": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "prospect_name": "Jane Doe",
+      "company": "Example Corp",
+      "linkedin_activity": [
+        "Posted about recent product launch",
+        "Shared an article on industry trends",
+        "Celebrated 10th work anniversary at Example Corp"
+      ],
+      "twitter_presence": [
+        "Tweeted about the importance of sustainable practices in manufacturing",
+        "Engaged in a discussion about innovative technologies in her field",
+        "Followed key influencers in the tech industry"
+      ],
+      "company_news": [
+        "Example Corp secured $5 million in funding",
+        "Launch of a new AI-based product line",
+        "Partnership with Tech Innovators Inc."
+      ],
+      "recent_achievements": [
+        "Recognized as a top leader in her field by Industry Magazine",
+        "Speaker at the Tech Insights Conference 2023",
+        "Published a paper on new technologies in sustainable manufacturing"
+      ],
+      "pain_points": [
+        "Struggling with integrating new technologies into legacy systems",
+        "Facing challenges in employee skills development",
+        "Need for better data analytics tools"
+      ],
+      "tech_stack": [
+        "Uses Salesforce for CRM",
+        "Recently adopted Azure for cloud services",
+        "Implementing AI solutions for data processing"
+      ],
+      "research_summary": "Jane Doe is an established professional at Example Corp with a strong presence in LinkedIn and Twitter, actively engaging in industry discussions and showcasing thought leadership. Her company recently achieved significant funding and product development milestones while facing challenges in technology integration and employee skills.",
+      "personalization_hooks": [
+        "Mention her recent speaking engagement to connect on shared industry insights",
+        "Discuss potential solutions for her company's challenges with data analytics",
+        "Highlight common interests in sustainable practices and innovative technologies"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Prospect Research Agent",
+      "timestamp": "2023-10-02T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T17:52:54.464301",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "prospect_name": "Jane Doe",
+      "company": "Example Corp",
+      "linkedin_activity": [
+        "Posted about recent product launch",
+        "Shared an article on industry trends",
+        "Celebrated 10th work anniversary at Example Corp"
+      ],
+      "twitter_presence": [
+        "Tweeted about the importance of sustainable practices in manufacturing",
+        "Engaged in a discussion about innovative technologies in her field",
+        "Followed key influencers in the tech industry"
+      ],
+      "company_news": [
+        "Example Corp secured $5 million in funding",
+        "Launch of a new AI-based product line",
+        "Partnership with Tech Innovators Inc."
+      ],
+      "recent_achievements": [
+        "Recognized as a top leader in her field by Industry Magazine",
+        "Speaker at the Tech Insights Conference 2023",
+        "Published a paper on new technologies in sustainable manufacturing"
+      ],
+      "pain_points": [
+        "Struggling with integrating new technologies into legacy systems",
+        "Facing challenges in employee skills development",
+        "Need for better data analytics tools"
+      ],
+      "tech_stack": [
+        "Uses Salesforce for CRM",
+        "Recently adopted Azure for cloud services",
+        "Implementing AI solutions for data processing"
+      ],
+      "research_summary": "Jane Doe is an established professional at Example Corp with a strong presence in LinkedIn and Twitter, actively engaging in industry discussions and showcasing thought leadership. Her company recently achieved significant funding and product development milestones while facing challenges in technology integration and employee skills.",
+      "personalization_hooks": [
+        "Mention her recent speaking engagement to connect on shared industry insights",
+        "Discuss potential solutions for her company's challenges with data analytics",
+        "Highlight common interests in sustainable practices and innovative technologies"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Prospect Research Agent",
+      "timestamp": "2023-10-02T12:00:00Z"
+    }
+  }
+}

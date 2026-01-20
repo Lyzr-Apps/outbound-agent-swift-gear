@@ -1,0 +1,68 @@
+{
+  "agent_name": "Response Handler Agent",
+  "agent_id": "696fc0281d92f5e2dd227920",
+  "agent_purpose": "response_classifier",
+  "description": "Response handler agent that analyzes incoming prospect replies, classifies intent (interested/not interested/questions/objections), extracts sentiment and key points, generates draft replies with Calendly links, and provides recommended next actions.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "total_responses": "string",
+      "responses_analyzed": "string",
+      "response_breakdown": {
+        "interested": "string",
+        "not_interested": "string",
+        "questions": "string",
+        "objections": "string"
+      },
+      "analyzed_responses": [
+        "any"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "total_responses": "0",
+      "responses_analyzed": "0",
+      "response_breakdown": {
+        "interested": "0",
+        "not_interested": "0",
+        "questions": "0",
+        "objections": "0"
+      },
+      "analyzed_responses": [],
+      "summary": "No email responses provided for analysis. Please fetch or submit email responses to receive a sample analysis and draft reply."
+    },
+    "metadata": {
+      "agent_name": "Response Handler Agent",
+      "timestamp": "2024-06-10T17:46:36Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T17:53:10.220756",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "total_responses": "0",
+      "responses_analyzed": "0",
+      "response_breakdown": {
+        "interested": "0",
+        "not_interested": "0",
+        "questions": "0",
+        "objections": "0"
+      },
+      "analyzed_responses": [],
+      "summary": "No email responses provided for analysis. Please fetch or submit email responses to receive a sample analysis and draft reply."
+    },
+    "metadata": {
+      "agent_name": "Response Handler Agent",
+      "timestamp": "2024-06-10T17:46:36Z"
+    }
+  }
+}

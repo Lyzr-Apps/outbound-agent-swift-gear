@@ -1,0 +1,50 @@
+{
+  "workflow_status": "complete",
+  "total_agents": 5,
+  "agents_created": 5,
+  "agents": {
+    "campaign_orchestrator": {
+      "agent_id": "696fbfe9d6d0dcaec1115278",
+      "name": "Campaign Orchestrator",
+      "type": "manager",
+      "status": "created",
+      "schema_saved": true
+    },
+    "prospect_research_agent": {
+      "agent_id": "696fbfa9d6d0dcaec111525d",
+      "name": "Prospect Research Agent",
+      "type": "sub-agent",
+      "status": "created",
+      "schema_saved": true
+    },
+    "email_personalization_agent": {
+      "agent_id": "696fbfc4d6d0dcaec1115263",
+      "name": "Email Personalization Agent",
+      "type": "sub-agent",
+      "status": "created",
+      "schema_saved": true
+    },
+    "email_sender_agent": {
+      "agent_id": "696fc0091d92f5e2dd227913",
+      "name": "Email Sender Agent",
+      "type": "independent",
+      "status": "created",
+      "schema_saved": true
+    },
+    "response_handler_agent": {
+      "agent_id": "696fc0281d92f5e2dd227920",
+      "name": "Response Handler Agent",
+      "type": "independent",
+      "status": "created",
+      "schema_saved": true
+    }
+  },
+  "response_schemas": [
+    "prospect_research_agent_response.json",
+    "email_personalization_agent_response.json",
+    "campaign_orchestrator_response.json",
+    "email_sender_agent_response.json",
+    "response_handler_agent_response.json"
+  ],
+  "last_updated": "2026-01-20T00:00:00Z"
+}
